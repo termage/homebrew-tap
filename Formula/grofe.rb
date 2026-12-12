@@ -6,23 +6,23 @@ class Grofe < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/termage/grofe/releases/download/v0.8.0/grofe-v0.8.0-aarch64-apple-darwin.tar.gz"
-      sha256 "a2c709fac07aaed7713deeabf322f1e06f087e11d230446b07dcacc1121b6528"
+      url "https://github.com/termage/grofe/releases/download/v0.8.1/grofe-v0.8.1-aarch64-apple-darwin.tar.gz"
+      sha256 "ae4ff436756b34b30662a4adb72e01bb29f8edc1da3818c9ddf4843691e9c23c"
     end
     on_intel do
-      url "https://github.com/termage/grofe/releases/download/v0.8.0/grofe-v0.8.0-x86_64-apple-darwin.tar.gz"
-      sha256 "fba625a0d1c19f00424bbd04b625f8664a94efb99d2e6274328d202dac685c7f"
+      url "https://github.com/termage/grofe/releases/download/v0.8.1/grofe-v0.8.1-x86_64-apple-darwin.tar.gz"
+      sha256 "71f5e81d871d56dd313b5a3966ffa76ba2a1ad4707218480321f4efa242a4330"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/termage/grofe/releases/download/v0.8.0/grofe-v0.8.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "46f3fc88c225eb67b35819ccd31e09a3ae55c2ca7a018dd8b91d6c350dd1a1a9"
+      url "https://github.com/termage/grofe/releases/download/v0.8.1/grofe-v0.8.1-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "9b174161d453e3c06fdfcc053022f7725d3a95945b70025fb1e20a7c16510c49"
     end
     on_intel do
-      url "https://github.com/termage/grofe/releases/download/v0.8.0/grofe-v0.8.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "e2bf2d26d94b3a537271bb025fd071706365777e4e686cc4a8cc579b2fe347bb"
+      url "https://github.com/termage/grofe/releases/download/v0.8.1/grofe-v0.8.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "8da60ab5bc6cc4750fb039abc5f5497cd6a9695aef4099c8f54f35c723b51472"
     end
   end
 
